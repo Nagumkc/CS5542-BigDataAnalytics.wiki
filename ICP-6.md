@@ -10,12 +10,22 @@ Use the video keyframes from a previous assignment for Image Classification/Obje
 
 link to source code:[source code](https://github.com/Nagumkc/CS5542-BigDataAnalytics/tree/master/ICP%206/Source/SourceCode/ImageClassification/src/main/scala)
 
+
+**code snippet showing displaying Fuzzy Results**
+
+![](https://github.com/Nagumkc/CS5542-BigDataAnalytics/blob/master/ICP%206/Documentation/Screen%20Shot%202018-02-23%20at%208.23.05%20PM.png)
+
+**Result showing Feature Extraction:**
+
+![](https://github.com/Nagumkc/CS5542-BigDataAnalytics/blob/master/ICP%206/Documentation/1.PNG)
+
+**Decision Tree Fuzzy classification Results:**
 ![](https://github.com/Nagumkc/CS5542-BigDataAnalytics/blob/master/ICP%206/Documentation/dt.PNG)
 
-**Random Forest Fuzzy classification:**
+**Random Forest Fuzzy classification Results:**
 
 ![](https://github.com/Nagumkc/CS5542-BigDataAnalytics/blob/master/ICP%206/Documentation/rf.PNG)
 
-**Naive Bayes Fuzzy Classification**
+**Naive Bayes Fuzzy Classification Results:**
 
 ![](https://github.com/Nagumkc/CS5542-BigDataAnalytics/blob/master/ICP%206/Documentation/nb.PNG)
