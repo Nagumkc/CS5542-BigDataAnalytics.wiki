@@ -18,3 +18,8 @@ c.Absolute Mean Square Loss Difference.
 ## Output:
 
 ![](https://github.com/Nagumkc/CS5542-BigDataAnalytics/blob/master/ICP%207/documentation/Screen%20Shot%202018-03-01%20at%207.12.31%20PM.png)
+
+
+## Output for Linear Regression with noise
+
+![](https://github.com/Nagumkc/CS5542-BigDataAnalytics/blob/master/ICP%207/documentation/3.jpeg)
