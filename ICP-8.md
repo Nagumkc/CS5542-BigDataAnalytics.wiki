@@ -96,3 +96,9 @@ Using this cost gradient, we iteratively update the weight matrix until we reach
 
 
 ## Explain placeholders and feed_dict.
+
+ A placeholder is simply a variable that we will assign data to at a later date. It allows us to create our operations and build our computation graph, without needing the data. In TensorFlow terminology, we then feed data into the graph through these placeholders.
+
+we create a placeholder called x, i.e. a place in memory where we will store value later on.
+
+Then when we define the values of x in the feed_dict we can have any number of values. The code should still work and give the same answer, but now it will also work with any number of values in feed_dict.
