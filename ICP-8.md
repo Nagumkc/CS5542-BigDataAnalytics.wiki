@@ -74,3 +74,11 @@ In order to learn our softmax model via gradient descent, we need to compute the
 we create a placeholder called x, i.e. a place in memory where we will store value later on.
 
 Then when we define the values of x in the feed_dict we can have any number of values. The code should still work and give the same answer, but now it will also work with any number of values in feed_dict.
+
+
+Sources:
+
+https://www.kdnuggets.com/2016/07/softmax-regression-related-logistic-regression.html
+
+https://learningtensorflow.com/lesson4/
+
