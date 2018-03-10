@@ -1,5 +1,3 @@
-## ICP 8
-
 # Team 6-2
 
 Rohith Kumar Nagulapati , 16
