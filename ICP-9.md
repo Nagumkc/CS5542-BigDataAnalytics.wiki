@@ -1,3 +1,9 @@
+## Team 6-2:
+
+Rohith Kumar Nagulapati, 16
+
+Nageswara Rao Nandigam, 17
+
 ## Question:
 
 Write a Tensor Flow program for the following Tasks.
